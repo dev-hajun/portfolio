@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light;
+  --color-white: #fff;
+  --color-ink: #171717;
+  --color-muted: #626262;
+  --color-line: #e4e4e4;
+  --color-surface: #f7f7f7;
+  --color-accent: #2455f5;
+  --color-button: #1c1c1c;
+  --color-cta: #111;
+  --font-body: 'Paperlogy', sans-serif;
+  --font-regular: 400;
+  --font-medium: 500;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-56: 56px;
+  --space-64: 64px;
+  --space-80: 80px;
+  --space-96: 96px;
+  --content-width: 1120px;
+  --page-gutter: 48px;
+  --radius-button: 16px;
+}
+@media (max-width: 767px) {
+  :root {
+    --page-gutter: 24px;
+  }
+}

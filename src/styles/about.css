@@ -1,0 +1,177 @@
+.about-intro {
+  padding-block: 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 672px) minmax(0, 376px);
+  gap: 72px;
+}
+.about-identity {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+.about-identity h1 {
+  white-space: pre-line;
+}
+.about-identity .page-description {
+  line-height: 1.65;
+}
+.about-context {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding-block: 12px;
+}
+.about-context h2 {
+  font-size: 24px;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+}
+.about-context p {
+  font-size: 17px;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+.about-context p.small {
+  font-size: 14px;
+}
+.responsibilities {
+  padding-block: 48px;
+}
+.responsibilities > .section-description {
+  margin-block: 24px;
+}
+.role-list {
+  border-top: 1px solid var(--color-line);
+}
+.role-row {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 72px;
+  padding-block: 32px;
+  border-bottom: 1px solid var(--color-line);
+}
+.role-row:last-child {
+  border-bottom: 0;
+}
+.role-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.role-description {
+  font-size: 20px;
+  line-height: 1.65;
+}
+.skills-section {
+  padding-block: 64px;
+}
+.skills-section > .section-heading {
+  margin-bottom: 32px;
+}
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding-top: 32px;
+}
+.skills-grid h3 {
+  font-size: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+  letter-spacing: 0;
+}
+.skills-grid p {
+  font-size: 17px;
+  color: var(--color-muted);
+  line-height: 1.65;
+  white-space: pre-line;
+}
+.experience-section {
+  padding-block: 32px 64px;
+}
+.experience-section > .section-description {
+  margin-block: 16px 32px;
+}
+.experience-section .directory-grid {
+  row-gap: 24px;
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .about-hero-grid {
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 48px;
+  }
+  .about-identity h1 {
+    font-size: 42px;
+  }
+  .role-row {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+@media (max-width: 767px) {
+  .about-intro {
+    padding-block: 40px;
+    gap: 24px;
+  }
+  .about-hero-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .about-context {
+    display: contents;
+  }
+  .about-context .portrait {
+    order: 0;
+  }
+  .about-identity {
+    order: 1;
+    gap: 24px;
+  }
+  .about-identity h1 {
+    font-size: 32px;
+  }
+  .about-context h2 {
+    order: 2;
+    font-size: 20px;
+    margin-top: 8px;
+  }
+  .about-context p {
+    order: 3;
+  }
+  .about-context p.small {
+    order: 4;
+    margin-top: -16px;
+  }
+  .responsibilities {
+    padding-block: 40px;
+  }
+  .role-row {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-block: 32px;
+  }
+  .role-description {
+    font-size: 18px;
+  }
+  .skills-section {
+    padding-block: 40px;
+  }
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 32px;
+  }
+  .experience-section {
+    padding-block: 32px 40px;
+  }
+}

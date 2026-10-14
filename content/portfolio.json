@@ -1,0 +1,171 @@
+{
+  "projects": [
+    {
+      "slug": "con",
+      "title": "CON",
+      "summary": "학생 개발자 프리랜서 구인 플랫폼",
+      "role": "Director · Front-end Developer",
+      "period": "",
+      "stack": ["React"],
+      "description": "학생 개발자와 프로젝트를 연결하는 프리랜서 구인 플랫폼입니다.",
+      "responsibilities": "React 기반 Front-end 웹사이트 개발 및 제품, 마케팅, 법률책임자",
+      "image": "/assets/con.png",
+      "featuredOrder": 1
+    },
+    {
+      "slug": "cck-ide",
+      "title": "CCK IDE",
+      "summary": "웹 IDE 플랫폼",
+      "role": "Director · Full-stack Developer",
+      "period": "",
+      "stack": ["Go", "Python", "Next.js"],
+      "description": "브라우저에서 개발하는 웹 IDE 플랫폼입니다.",
+      "responsibilities": "Go, Python, Next.js 기반 Full-stack 웹사이트 개발 및 제품, 법률책임자. UI/UX, 보안, 리소스 최적화를 담당합니다.",
+      "image": "/assets/cck-ide.png",
+      "featuredOrder": 2
+    },
+    {
+      "slug": "cck-docker",
+      "title": "CCK Docker",
+      "summary": "Docker 컨테이너 관리 대시보드",
+      "role": "Full-stack 개발 · UI/UX",
+      "period": "",
+      "stack": ["Docker"],
+      "description": "Docker 컨테이너를 관리하는 대시보드입니다.",
+      "responsibilities": "Docker 컨테이너 관리 대시보드의 Full-stack 개발 · UI/UX를 담당합니다.",
+      "image": "/assets/cck-docker.png",
+      "featuredOrder": 3
+    }
+  ],
+  "records": [
+    {
+      "id": "education-1",
+      "kind": "education",
+      "period": "2026. 08. 04  -\n2027. 02. 26",
+      "title": "코드잇 스프린트 Full-stack 16기",
+      "description": "고용노동부 K-디지털 트레이닝 직업훈련",
+      "sortOrder": 0
+    },
+    {
+      "id": "education-2",
+      "kind": "education",
+      "period": "2026. 04. 18  -\n2026. 07. 29",
+      "title": "부경대학교 정보보호영재교육원",
+      "description": "중퇴",
+      "sortOrder": 1
+    },
+    {
+      "id": "education-3",
+      "kind": "education",
+      "period": "2025. 07. 21",
+      "title": "동신중학교 정원 외 학적관리자",
+      "description": "자퇴",
+      "sortOrder": 2
+    },
+    {
+      "id": "education-4",
+      "kind": "education",
+      "period": "2025. 04. 26 -\n2025. 12. 06",
+      "title": "대구대학교 정보보호영재교육원",
+      "description": "수료",
+      "sortOrder": 3
+    },
+    {
+      "id": "education-5",
+      "kind": "education",
+      "period": "2024. 03. 16  -\n2024. 12. 21",
+      "title": "부산광역시교육청 AI정보영재교육원",
+      "description": "자퇴",
+      "sortOrder": 4
+    },
+    {
+      "id": "education-6",
+      "kind": "education",
+      "period": "2022. 03. 16  -\n2023. 12. 06",
+      "title": "동래교육지원청 정보영재교육원",
+      "description": "수료",
+      "sortOrder": 5
+    },
+    {
+      "id": "awards-1",
+      "kind": "awards",
+      "period": "2026. 08. 04\n2027. 02. 26",
+      "title": "해킹 메일 아이디어 경진대회 고등부 우수상",
+      "description": "한국산업단지공단 | 국가정보자원관리원 화재 사고를 이용한 PDF 악성코드 해킹 기법",
+      "sortOrder": 0
+    },
+    {
+      "id": "awards-2",
+      "kind": "awards",
+      "period": "2026. 04. 18\n2026. 07. 29",
+      "title": "정보처리전문가 은상 및 동상",
+      "description": "서울컴퓨터교육협의회 주최 | 정보처리기능사 문제 풀이",
+      "sortOrder": 1
+    },
+    {
+      "id": "awards-3",
+      "kind": "awards",
+      "period": "2026. 08. 04\n2027. 02. 26",
+      "title": "영재교육원 학업 우수상",
+      "description": "부산광역시 동래교육지원청 정보영재교육원 | 학업 우수상",
+      "sortOrder": 2
+    },
+    {
+      "id": "awards-4",
+      "kind": "awards",
+      "period": "2026. 08. 04\n2027. 02. 26",
+      "title": "교통약자 실내 자율주행 이동카트 최우수상 및 대상",
+      "description": "국제청소년로봇연맹 | 최우수상\n초등로봇교육연구회 | 대상",
+      "sortOrder": 3
+    },
+    {
+      "id": "awards-5",
+      "kind": "awards",
+      "period": "2026. 08. 04\n2027. 02. 26",
+      "title": "C언어 알고리즘 마스터 장려상",
+      "description": "서울컴퓨터교육협의회 주최 | C언어 필기 문제 풀이",
+      "sortOrder": 4
+    },
+    {
+      "id": "awards-6",
+      "kind": "awards",
+      "period": "2026. 08. 04\n2027. 02. 26",
+      "title": "학교장 정보과학 부문 표창장",
+      "description": "명장초등학교 | 정보과학 부문 표창장",
+      "sortOrder": 5
+    },
+    {
+      "id": "activities-1",
+      "kind": "activities",
+      "period": "2026. 08. 04\n2027. 02. 26",
+      "title": "중소벤처기업연수원 및 애플 제조업 R&D 지원센터",
+      "description": "중소벤처기업연수원에서 애플 제조업 R&D 지원센터를 방문 및 참관.",
+      "sortOrder": 0
+    },
+    {
+      "id": "activities-2",
+      "kind": "activities",
+      "period": "2026. 08. 04\n2027. 02. 26",
+      "title": "카이스트 IP CEO 10팀",
+      "description": "드론을 활용한 경제적, 산업적, 안보적 이익을 위한 제품 PRD, IA 제작 프로젝트",
+      "sortOrder": 1
+    },
+    {
+      "id": "activities-3",
+      "kind": "activities",
+      "period": "2026. 04. 18\n2026. 07. 29",
+      "title": "2024 창의융합 한마당",
+      "description": "부산광역시교육청 | 체험형 교육 행사 앙부일구 3D 모델링 제품 출품",
+      "sortOrder": 2
+    },
+    {
+      "id": "activities-4",
+      "kind": "activities",
+      "period": "2026. 08. 04\n2027. 02. 26",
+      "title": "K-ICT WEEK in BUSAN 2024",
+      "description": "부산광역시교육청 | 딥러닝 기반 이미지 센서를 활용한 자동 분리수거 제품 출품",
+      "sortOrder": 3
+    }
+  ],
+  "otherActivities": []
+}

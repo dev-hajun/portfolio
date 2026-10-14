@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/
+.env
+.env.*
+public/
+package-lock.json
+.playwright-mcp/
+coverage/
+design-output/
+playwright-report/
+test-results/

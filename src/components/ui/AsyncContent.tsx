@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { ui } from '../../config/site';
 import { ApiError } from '../../lib/api';
 import { TextLink } from './TextLink';
+import { ContentPlaceholder } from './ContentPlaceholder';
 
 export function AsyncContent<T>({
   resource,
@@ -11,11 +12,7 @@ export function AsyncContent<T>({
   children: (data: T) => ReactNode;
 }) {
   if (resource.loading) {
-    return (
-      <div className="container content-state" role="status">
-        {ui.loading}
-      </div>
-    );
+    return <ContentPlaceholder />;
   }
   if (resource.error) {
     return (

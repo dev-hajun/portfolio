@@ -21,11 +21,11 @@ export default function OtherActivitiesPage() {
     <>
       <PageIntro {...ui.other} />
       <section className="container record-section section-border">
-        <div className="section-heading directory-heading">
+        <div className="section-heading directory-heading" data-reveal>
           <h2>{ui.other.heading}</h2>
           <SearchField value={query} onChange={setQuery} label={ui.other.search} />
         </div>
-        <div className="filters" role="group" aria-label="활동 유형">
+        <div className="filters" data-reveal role="group" aria-label="활동 유형">
           {ui.other.categories.map((item) => (
             <button
               key={item}
@@ -42,10 +42,12 @@ export default function OtherActivitiesPage() {
             <>
               {data.items.length ? (
                 <div className="directory-grid">
-                  {data.items.map((activity) => (
+                  {data.items.map((activity, index) => (
                     <Link
                       to={activityPath(activity.slug)}
                       className="activity-card"
+                      data-reveal
+                      data-reveal-order={index % 4}
                       key={activity.slug}
                     >
                       <div className="activity-meta">

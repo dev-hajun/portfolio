@@ -20,7 +20,7 @@ export default function ProjectsPage() {
     <>
       <PageIntro {...ui.projects} />
       <section className="container directory-section">
-        <div className="section-heading directory-heading">
+        <div className="section-heading directory-heading" data-reveal>
           <h2>
             {ui.projects.heading}
             {resource.data && <span className="inline-count">{resource.data.total}</span>}
@@ -33,8 +33,8 @@ export default function ProjectsPage() {
             <>
               {data.items.length ? (
                 <div className="directory-grid" aria-live="polite">
-                  {data.items.map((project) => (
-                    <ProjectCard project={project} key={project.slug} />
+                  {data.items.map((project, index) => (
+                    <ProjectCard project={project} key={project.slug} revealOrder={index % 4} />
                   ))}
                 </div>
               ) : (

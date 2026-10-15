@@ -19,7 +19,7 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-container">
-        <div className="footer-top">
+        <div className="footer-top" data-reveal>
           <a className="footer-thanks" href={footer.thanksUrl} target="_blank" rel="noreferrer">
             {footer.thanks}
           </a>
@@ -38,7 +38,7 @@ export function Footer() {
             ))}
           </nav>
         </div>
-        <div className="footer-contact">
+        <div className="footer-contact" data-reveal>
           <p className="footer-prompt">{footer.prompt}</p>
           <div className="footer-policies-social">
             <ul className="footer-policies">
@@ -61,7 +61,7 @@ export function Footer() {
             </ul>
           </div>
         </div>
-        <div className="footer-bottom">
+        <div className="footer-bottom" data-reveal>
           <a href={`mailto:${site.email}`}>{site.email}</a>
           <p>{site.copyright}</p>
         </div>

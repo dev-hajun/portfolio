@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 import { useResource } from '../hooks/useResource';
 import { SiteLayout } from '../components/layout/SiteLayout';
 import NotFoundPage from './NotFoundPage';
+import { ContentPlaceholder } from '../components/ui/ContentPlaceholder';
 
 const AdminPage = lazy(() => import('../admin/AdminPage'));
 
@@ -22,11 +23,7 @@ export default function AdminGateway() {
   );
   const resource = useResource(load);
   if (resource.loading) {
-    return (
-      <div className="container content-state" role="status">
-        페이지를 확인하고 있습니다.
-      </div>
-    );
+    return <ContentPlaceholder />;
   }
   if (resource.error) {
     return (
@@ -39,13 +36,7 @@ export default function AdminGateway() {
     );
   }
   return resource.data?.isAdmin ? (
-    <Suspense
-      fallback={
-        <div className="container content-state" role="status">
-          관리자 페이지를 불러오고 있습니다.
-        </div>
-      }
-    >
+    <Suspense fallback={<ContentPlaceholder />}>
       <AdminPage />
     </Suspense>
   ) : (

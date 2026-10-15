@@ -6,13 +6,17 @@ import { Icon } from '../ui/Icon';
 export function ProjectCard({
   project,
   featured = false,
+  revealOrder = 0,
 }: {
   project: ProjectSummary;
   featured?: boolean;
+  revealOrder?: number;
 }) {
   return (
     <Link
       to={projectPath(project.slug)}
+      data-reveal
+      data-reveal-order={revealOrder}
       className={`project-card ${featured ? 'project-card--featured' : ''}`}
     >
       {featured && project.image && (

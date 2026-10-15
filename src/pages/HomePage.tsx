@@ -13,7 +13,7 @@ export default function HomePage() {
     <AsyncContent resource={resource}>
       {(data) => (
         <>
-          <section className="container home-hero">
+          <section className="container home-hero" data-reveal>
             <div className="home-identity">
               <div className="home-name">
                 <p className="eyebrow">{site.hero.eyebrow}</p>
@@ -32,10 +32,12 @@ export default function HomePage() {
               className="container selected-section section-border"
               aria-labelledby="selected-heading"
             >
-              <h2 id="selected-heading">{ui.selected}</h2>
+              <h2 id="selected-heading" data-reveal>
+                {ui.selected}
+              </h2>
               <div className="featured-grid">
-                {data.projects.map((project) => (
-                  <ProjectCard project={project} featured key={project.slug} />
+                {data.projects.map((project, index) => (
+                  <ProjectCard project={project} featured key={project.slug} revealOrder={index} />
                 ))}
               </div>
             </section>
@@ -45,12 +47,14 @@ export default function HomePage() {
               className="container recent-section section-border"
               aria-labelledby="recent-heading"
             >
-              <h2 id="recent-heading">{ui.recent}</h2>
+              <h2 id="recent-heading" data-reveal>
+                {ui.recent}
+              </h2>
               {recentGroups
                 .filter((group) => data[group.key].length > 0)
                 .map((group) => (
                   <section key={group.key} className="recent-group">
-                    <div className="recent-group-heading">
+                    <div className="recent-group-heading" data-reveal>
                       <p className="eyebrow">{group.eyebrow}</p>
                       <h3>{group.title}</h3>
                     </div>

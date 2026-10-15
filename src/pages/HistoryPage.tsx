@@ -15,7 +15,7 @@ export default function HistoryPage({ kind }: { kind: RecordKind }) {
     <>
       <PageIntro {...config} />
       <section className="container record-section section-border">
-        <div className="section-heading">
+        <div className="section-heading" data-reveal>
           <h2>{config.heading}</h2>
           {resource.data?.length ? (
             <span className="record-count">{resource.data.length}개 기록</span>

@@ -33,6 +33,9 @@
 *::after {
   box-sizing: border-box;
 }
+html {
+  scroll-padding-top: 112px;
+}
 body {
   margin: 0;
   font-family: var(--font-body);
@@ -169,6 +172,9 @@ main {
   transform: none;
 }
 @media (max-width: 767px) {
+  html {
+    scroll-padding-top: 100px;
+  }
   h1 {
     font-size: 36px;
     line-height: 1.35;

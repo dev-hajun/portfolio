@@ -16,7 +16,7 @@ export function PageCta() {
 
   return (
     <section className="page-cta" aria-labelledby="page-cta-heading">
-      <div className="container page-cta-inner">
+      <div className="container page-cta-inner" data-reveal>
         <h2 id="page-cta-heading">{cta.title}</h2>
         {cta.action.href !== undefined ? (
           <a

@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react';
 import type { RouteObject } from 'react-router-dom';
 import { SiteLayout } from '../components/layout/SiteLayout';
 import { paths } from '../config/site';
+import { ContentPlaceholder } from '../components/ui/ContentPlaceholder';
 
 const HomePage = lazy(() => import('../pages/HomePage'));
 
@@ -38,13 +39,7 @@ export const routes: RouteObject[] = [
   {
     path: '*',
     element: (
-      <Suspense
-        fallback={
-          <div className="container content-state" role="status">
-            페이지를 불러오고 있습니다.
-          </div>
-        }
-      >
+      <Suspense fallback={<ContentPlaceholder />}>
         <AdminGateway />
       </Suspense>
     ),

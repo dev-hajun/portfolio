@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import type { ProjectSummary } from '../../../shared/types';
+import type { ProjectSummary } from '../../types/portfolio';
 import { projectPath } from '../../config/site';
 import { Icon } from '../ui/Icon';
 

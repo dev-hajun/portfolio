@@ -1,0 +1,129 @@
+.menu-glyph {
+  display: block;
+  flex: none;
+  fill: currentColor;
+}
+
+.menu-glyph path {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    transform 240ms ease,
+    opacity 160ms ease;
+}
+
+.menu-glyph--expanded .menu-glyph-top {
+  transform: translateY(5px) rotate(45deg);
+}
+
+.menu-glyph--expanded .menu-glyph-middle {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+.menu-glyph--expanded .menu-glyph-bottom {
+  transform: translateY(-5px) rotate(-45deg);
+}
+
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--color-white);
+  color: var(--color-ink);
+}
+
+.mobile-menu::backdrop {
+  background: rgba(23, 23, 23, 0.12);
+}
+
+.mobile-menu-inner {
+  padding: 24px var(--page-gutter) 32px;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-menu-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 24px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.mobile-menu nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-menu nav a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.4;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.mobile-menu nav a.active {
+  color: var(--color-accent);
+}
+
+.mobile-menu-copyright {
+  margin-top: auto;
+  padding-top: 40px;
+  font-size: 12px;
+  color: var(--color-muted);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mobile-menu[data-state='opening'] nav a,
+  .mobile-menu[data-state='open'] nav a {
+    animation: menu-item-enter 360ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .mobile-menu[data-state='opening'] .mobile-menu-copyright,
+  .mobile-menu[data-state='open'] .mobile-menu-copyright {
+    animation: menu-item-enter 360ms cubic-bezier(0.16, 1, 0.3, 1) 240ms both;
+  }
+
+  @keyframes menu-item-enter {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-glyph path {
+    transition: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .mobile-menu-inner {
+    padding-top: 16px;
+  }
+  .mobile-menu-top {
+    padding-bottom: 16px;
+  }
+}

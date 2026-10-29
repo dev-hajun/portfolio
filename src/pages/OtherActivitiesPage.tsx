@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import { Link } from 'react-router-dom';
-import { api } from '../lib/api';
+import { portfolioData } from '../data/portfolio';
 import { useResource } from '../hooks/useResource';
 import { useDirectory } from '../hooks/useDirectory';
 import { activityPath, ui } from '../config/site';
@@ -13,7 +13,7 @@ import { Icon } from '../components/ui/Icon';
 export default function OtherActivitiesPage() {
   const { query, category, page, setQuery, setCategory, setPage } = useDirectory();
   const load = useCallback(
-    (signal: AbortSignal) => api.activities(query, category, page, signal),
+    (signal: AbortSignal) => portfolioData.activities(query, category, page, signal),
     [query, category, page],
   );
   const resource = useResource(load);

@@ -1,6 +1,6 @@
 import { createContext, useContext, type ReactNode } from 'react';
-import type { HomeData } from '../../shared/types';
-import { api } from '../lib/api';
+import type { HomeData } from '../types/portfolio';
+import { portfolioData } from '../data/portfolio';
 import { useResource } from '../hooks/useResource';
 
 type HomeResource = {
@@ -13,7 +13,7 @@ type HomeResource = {
 const PortfolioContext = createContext<HomeResource | null>(null);
 
 export function PortfolioProvider({ children }: { children: ReactNode }) {
-  const resource = useResource(api.home);
+  const resource = useResource(portfolioData.home);
   return <PortfolioContext value={resource}>{children}</PortfolioContext>;
 }
 

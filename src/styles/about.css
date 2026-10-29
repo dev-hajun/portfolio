@@ -139,18 +139,11 @@
   }
   .about-identity h1 {
     font-size: 32px;
+    word-break: keep-all;
   }
-  .about-context h2 {
-    order: 2;
-    font-size: 20px;
-    margin-top: 8px;
-  }
+  .about-context h2,
   .about-context p {
-    order: 3;
-  }
-  .about-context p.small {
-    order: 4;
-    margin-top: -16px;
+    display: none;
   }
   .responsibilities {
     padding-block: 40px;

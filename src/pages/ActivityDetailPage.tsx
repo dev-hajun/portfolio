@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import { useParams } from 'react-router-dom';
-import { api } from '../lib/api';
+import { portfolioData } from '../data/portfolio';
 import { useResource } from '../hooks/useResource';
 import { paths, ui } from '../config/site';
 import { AsyncContent } from '../components/ui/AsyncContent';
@@ -10,7 +10,7 @@ import { DetailFacts, DetailSection } from '../components/portfolio/DetailSectio
 
 export default function ActivityDetailPage() {
   const { slug = '' } = useParams();
-  const load = useCallback((signal: AbortSignal) => api.activity(slug, signal), [slug]);
+  const load = useCallback((signal: AbortSignal) => portfolioData.activity(slug, signal), [slug]);
   const resource = useResource(load);
   return (
     <AsyncContent resource={resource}>

@@ -96,6 +96,9 @@
   color: var(--color-muted);
   white-space: pre-line;
 }
+.history-period-line {
+  display: block;
+}
 .history-description {
   display: flex;
   flex-direction: column;
@@ -406,10 +409,26 @@
   .record-section > .section-heading {
     margin-bottom: 24px;
   }
+  .history-section {
+    padding-top: 0;
+  }
+  .history-heading {
+    display: none;
+  }
+  .empty-state {
+    padding-block: 32px;
+  }
   .history-row {
-    grid-template-columns: 1fr;
-    gap: 16px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
     padding-block: 24px;
+  }
+  .history-period {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
   .history-list--compact .history-row {
     grid-template-columns: 1fr;

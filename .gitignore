@@ -6,9 +6,8 @@ coverage/
 .cache/
 *.tsbuildinfo
 
-# Local runtime data and database backups
-data/*
-!data/.gitkeep
+# Legacy database backups (not used by the frontend)
+/data/
 *.sqlite
 *.sqlite-*
 *.sqlite3

@@ -1,6 +1,7 @@
 export const recordKinds = ['education', 'awards', 'certifications', 'activities'] as const;
-
 export type RecordKind = (typeof recordKinds)[number];
+export type DocumentRecordKind = 'education' | 'certifications';
+export type RecentKind = 'education' | 'activities' | 'awards';
 
 export interface HistoryRecord {
   id: string;
@@ -9,6 +10,8 @@ export interface HistoryRecord {
   title: string;
   description: string;
   sortOrder: number;
+  image?: string;
+  content?: string;
 }
 
 export interface ProjectSummary {
@@ -54,25 +57,9 @@ export interface HomeData {
   activities: HistoryRecord[];
 }
 
-export interface SeedContent {
+export interface PortfolioContent {
   projects: Project[];
   records: HistoryRecord[];
   otherActivities: OtherActivity[];
-}
-
-export type RecentKind = 'education' | 'activities' | 'awards';
-
-export interface HomeSelection {
-  featuredProjects: string[];
-  recent: Record<RecentKind, string | null>;
-}
-
-export interface AdminContent extends SeedContent {
-  home: HomeSelection;
-}
-
-export interface AdminSession {
-  authenticated: boolean;
-  username?: string;
-  csrfToken?: string;
+  home?: { recent?: Partial<Record<RecentKind, string | null>> };
 }

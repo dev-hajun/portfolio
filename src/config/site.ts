@@ -1,4 +1,8 @@
-import type { RecordKind } from '../../shared/types';
+import type { RecordKind, DocumentRecordKind } from '../types/portfolio';
+
+export type SocialAction = { label: string; icon: string } & (
+  { href: string; copyText?: never } | { copyText: string; href?: never }
+);
 
 export const paths = {
   home: '/',
@@ -14,6 +18,8 @@ export const paths = {
 export const projectPath = (slug: string) => `${paths.projects}/${encodeURIComponent(slug)}`;
 
 export const activityPath = (slug: string) => `${paths.other}/${encodeURIComponent(slug)}`;
+export const recordPath = (kind: DocumentRecordKind, id: string) =>
+  `${paths[kind]}/${encodeURIComponent(id)}`;
 
 const menu = {
   about: { label: '소개', to: paths.about },
@@ -52,7 +58,7 @@ export const site = {
   },
   footer: {
     thanks: 'Thanks a lot.',
-    thanksUrl: 'https://crew-console.com/',
+    thanksUrl: paths.home,
     prompt: '새로운 질문이나 프로젝트에 대해\n이야기해 보세요.',
     groups: [
       { key: 'featured', title: '프로젝트 Top 3.', links: [] },
@@ -63,20 +69,15 @@ export const site = {
         links: [menu.projects, menu.awards, menu.certifications],
       },
     ],
-    policies: [
-      { label: '개인정보처리방침', href: 'https://crew-console.com/' },
-      { label: '이용약관', href: 'https://crew-console.com/' },
-      { label: '뉴스레터', href: 'mailto:contact@crew-console.com?subject=뉴스레터' },
-    ],
     socials: [
       {
         label: 'Instagram',
         icon: 'instagram',
-        href: 'https://instagram.com/crew_console_official',
+        href: 'https://instagram.com/dev.hajun',
       },
-      { label: 'X', icon: 'x', href: 'https://x.com/crew_console_kr' },
-      { label: 'Discord', icon: 'discord', href: 'https://discord.gg/KUgXtTGhA2' },
-    ],
+      { label: 'X', icon: 'x', href: 'https://x.com/dev_hajun' },
+      { label: 'Discord', icon: 'discord', copyText: 'dev.hajun' },
+    ] satisfies SocialAction[],
   },
 };
 

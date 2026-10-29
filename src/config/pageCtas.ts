@@ -32,6 +32,14 @@ export const pageCtas = {
     title: '다른 프로젝트에는\n어떤 고민을 담았을까요?',
     action: { label: '다른 프로젝트 보기', to: paths.projects },
   },
+  educationDetail: {
+    title: '배움의 과정들을,\n차곡차곡 기록합니다.',
+    action: { label: '다른 교육 기록 보기', to: paths.education },
+  },
+  certificationDetail: {
+    title: '배우고 증명한 것들을,\n한곳에 정리합니다.',
+    action: { label: '다른 자격증 보기', to: paths.certifications },
+  },
   awards: {
     title: '도전하며 쌓은 경험을,\n프로젝트에 담았습니다.',
     action: { label: '프로젝트 살펴보기', to: paths.projects },
@@ -62,10 +70,12 @@ export const pageCtaRoutes: { path: string; key: keyof typeof pageCtas }[] = [
   { path: paths.home, key: 'home' },
   { path: paths.about, key: 'about' },
   { path: paths.education, key: 'education' },
+  { path: `${paths.education}/:id`, key: 'educationDetail' },
   { path: paths.projects, key: 'projects' },
   { path: `${paths.projects}/:slug`, key: 'projectDetail' },
   { path: paths.awards, key: 'awards' },
   { path: paths.certifications, key: 'certifications' },
+  { path: `${paths.certifications}/:id`, key: 'certificationDetail' },
   { path: paths.activities, key: 'activities' },
   { path: paths.other, key: 'other' },
   { path: `${paths.other}/:slug`, key: 'activityDetail' },

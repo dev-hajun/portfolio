@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import { ui } from '../config/site';
-import { api } from '../lib/api';
+import { portfolioData } from '../data/portfolio';
 import { useDirectory } from '../hooks/useDirectory';
 import { useResource } from '../hooks/useResource';
 import { PageIntro } from '../components/ui/PageIntro';
@@ -12,7 +12,7 @@ import { ProjectCard } from '../components/portfolio/ProjectCard';
 export default function ProjectsPage() {
   const { query, page, setQuery, setPage } = useDirectory();
   const load = useCallback(
-    (signal: AbortSignal) => api.projects(query, page, signal),
+    (signal: AbortSignal) => portfolioData.projects(query, page, signal),
     [query, page],
   );
   const resource = useResource(load);

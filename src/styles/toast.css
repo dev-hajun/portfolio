@@ -5,20 +5,20 @@
   z-index: 200;
   display: flex;
   justify-content: center;
-  padding-inline: 16px;
+  padding-inline: var(--space-16);
   pointer-events: none;
 }
 
 .toast-message {
   max-width: 100%;
-  padding: 12px 20px;
-  border-radius: 16px;
+  padding: var(--space-12) var(--space-20);
+  border-radius: var(--radius-lg);
   background: var(--color-ink);
   color: var(--color-white);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-  font-size: 16px;
-  font-weight: 500;
-  line-height: 1.5;
+  box-shadow: var(--shadow-toast);
+  font-size: var(--font-size-16);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-normal);
   text-align: center;
   overflow-wrap: anywhere;
 }

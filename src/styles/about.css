@@ -1,131 +1,160 @@
 .about-intro {
-  padding-block: 72px;
+  padding-block: var(--space-72);
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: var(--space-32);
 }
 .about-hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 672px) minmax(0, 376px);
-  gap: 72px;
+  gap: var(--space-72);
 }
 .about-identity {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 24px;
+  gap: var(--space-24);
 }
 .about-identity h1 {
   white-space: pre-line;
 }
 .about-identity .page-description {
-  line-height: 1.65;
+  line-height: var(--line-height-body);
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: normal;
+}
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-12);
 }
 .about-context {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 12px;
-  padding-block: 12px;
+  gap: var(--space-12);
+  padding-block: var(--space-12);
 }
 .about-context h2 {
-  font-size: 24px;
-  line-height: 1.5;
-  letter-spacing: -0.02em;
+  font-size: var(--font-size-24);
+  line-height: var(--line-height-normal);
+  letter-spacing: var(--tracking-heading);
 }
 .about-context p {
-  font-size: 17px;
+  font-size: var(--font-size-17);
   color: var(--color-muted);
-  line-height: 1.6;
+  line-height: var(--line-height-relaxed);
 }
 .about-context p.small {
-  font-size: 14px;
+  font-size: var(--font-size-14);
 }
-.responsibilities {
-  padding-block: 48px;
+.personal-section {
+  padding-block: var(--space-40) var(--space-48);
 }
-.responsibilities > .section-description {
-  margin-block: 24px;
-}
-.role-list {
-  border-top: 1px solid var(--color-line);
-}
-.role-row {
+.personal-details {
   display: grid;
-  grid-template-columns: 280px minmax(0, 1fr);
-  gap: 72px;
-  padding-block: 32px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-48);
+  margin-top: var(--space-16);
+}
+.personal-details > div {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  align-items: baseline;
+  gap: var(--space-16);
+  padding-block: var(--space-24);
   border-bottom: 1px solid var(--color-line);
 }
-.role-row:last-child {
-  border-bottom: 0;
+.personal-details dt {
+  font-size: var(--font-size-16);
+  color: var(--color-muted);
 }
-.role-row > div {
+.personal-details dd {
+  font-size: var(--font-size-20);
+  overflow-wrap: anywhere;
+}
+.personal-details a:hover {
+  color: var(--color-accent);
+}
+.personal-name {
   display: flex;
-  flex-direction: column;
-  gap: 12px;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-12);
 }
-.role-description {
-  font-size: 20px;
-  line-height: 1.65;
+.personal-name-note {
+  font-size: var(--font-size-14);
+  color: var(--color-muted);
+  white-space: nowrap;
 }
 .skills-section {
-  padding-block: 64px;
+  padding-block: var(--space-64);
 }
-.skills-section > .section-heading {
-  margin-bottom: 32px;
+.skills-section > .section-heading,
+.experience-section > .section-heading {
+  margin-bottom: var(--space-32);
 }
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  padding-top: 32px;
+  gap: var(--space-24);
+  padding-top: var(--space-32);
 }
 .skills-grid h3 {
-  font-size: 20px;
+  font-size: var(--font-size-20);
   display: flex;
-  gap: 10px;
+  gap: var(--space-10);
   align-items: center;
-  margin-bottom: 12px;
+  margin-bottom: var(--space-12);
   letter-spacing: 0;
 }
-.skills-grid p {
-  font-size: 17px;
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-20) var(--space-16);
+  padding: 0;
+  list-style: none;
+}
+.skill-logo {
+  display: block;
+  width: 44.8px;
+  height: 38.4px;
+  object-fit: contain;
+}
+.skill-list--text {
+  display: block;
+  font-size: var(--font-size-17);
   color: var(--color-muted);
-  line-height: 1.65;
-  white-space: pre-line;
+  line-height: var(--line-height-body);
 }
 .experience-section {
-  padding-block: 32px 64px;
-}
-.experience-section > .section-description {
-  margin-block: 16px 32px;
+  padding-block: var(--space-64);
 }
 .experience-section .directory-grid {
-  row-gap: 24px;
+  row-gap: var(--space-24);
+  padding-top: var(--space-8);
 }
 @media (min-width: 768px) and (max-width: 1199px) {
   .about-hero-grid {
     grid-template-columns: minmax(0, 1fr) 280px;
-    gap: 48px;
+    gap: var(--space-48);
   }
   .about-identity h1 {
-    font-size: 42px;
-  }
-  .role-row {
-    grid-template-columns: 220px minmax(0, 1fr);
-    gap: 40px;
+    font-size: var(--font-size-42);
   }
 }
 @media (max-width: 767px) {
   .about-intro {
-    padding-block: 40px;
-    gap: 24px;
+    padding-block: var(--space-40);
+    gap: var(--space-24);
   }
   .about-hero-grid {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: var(--space-24);
   }
   .about-context {
     display: contents;
@@ -135,36 +164,46 @@
   }
   .about-identity {
     order: 1;
-    gap: 24px;
+    gap: var(--space-24);
   }
   .about-identity h1 {
-    font-size: 32px;
+    font-size: var(--font-size-32);
     word-break: keep-all;
   }
   .about-context h2,
   .about-context p {
     display: none;
   }
-  .responsibilities {
-    padding-block: 40px;
-  }
-  .role-row {
-    grid-template-columns: 1fr;
-    gap: 24px;
-    padding-block: 32px;
-  }
-  .role-description {
-    font-size: 18px;
-  }
   .skills-section {
-    padding-block: 40px;
+    padding-block: var(--space-40);
+  }
+  .personal-section {
+    padding-block: var(--space-32) var(--space-40);
+  }
+  .personal-details {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: var(--space-8);
+  }
+  .personal-details > div {
+    grid-template-columns: 80px minmax(0, 1fr);
+    padding-block: var(--space-20);
+  }
+  .personal-details dd {
+    font-size: var(--font-size-18);
   }
   .skills-grid {
     grid-template-columns: 1fr;
-    gap: 32px;
-    padding-top: 32px;
+    gap: var(--space-32);
+    padding-top: var(--space-32);
+  }
+  .skill-list {
+    column-gap: var(--space-12);
+  }
+  .skill-logo {
+    width: 35.2px;
+    height: 35.2px;
   }
   .experience-section {
-    padding-block: 32px 40px;
+    padding-block: var(--space-40);
   }
 }

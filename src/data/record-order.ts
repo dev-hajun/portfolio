@@ -4,8 +4,8 @@ export const usesRecordDate = (kind: RecordKind) =>
   kind === 'education' || kind === 'awards' || kind === 'certifications';
 
 // A period may contain an end date on the next line. Only its first date determines order.
-function startDate(period: string): number {
-  const match = period.match(/\b(\d{4})(?:\s*[.\-/년]\s*(\d{1,2})(?:\s*[.\-/월]\s*(\d{1,2}))?)?/);
+function startDate(period?: string | null): number {
+  const match = period?.match(/\b(\d{4})(?:\s*[.\-/년]\s*(\d{1,2})(?:\s*[.\-/월]\s*(\d{1,2}))?)?/);
   if (!match) return 0;
   const year = Number(match[1]);
   const month = Number(match[2] ?? 1);

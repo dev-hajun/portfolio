@@ -1,0 +1,127 @@
+[
+  {
+    "slug": "hacking-gifted",
+    "title": "정보보안경진대회",
+    "summary": "교육부가 주최하는 정보보안 경진대회에 참여",
+    "period": "2025. 10. 25",
+    "category": "학습·스터디",
+    "role": "응시자",
+    "content": "웹해킹, 암호학, 리버싱, 바이너리 분석, 포렌식, 인젝션 등을 진행했습니다.",
+    "outcomes": "웹해킹, 암호학, 인젝션 등 에서 큰 성과를 얻었지만, 포렌식, 바이너리 분석, 리버싱에서 약점을 보였습니다.\n\n앞으로 포렌식, 바이너리 분석, 리버싱 등을 더 공부할 예정입니다.",
+    "sortOrder": 1,
+    "officialLink": {
+      "label": "대회·교육원 안내 보기",
+      "url": "https://star.daegu.ac.kr/"
+    },
+    "organizations": {
+      "host": ["교육부"],
+      "organizer": [],
+      "sponsors": []
+    },
+    "retrospective": {
+      "content": "웹해킹, 암호학, 인젝션 등 에서 큰 성과를 얻었지만, 포렌식, 바이너리 분석, 리버싱에서 약점을 보였습니다.\n\n앞으로 포렌식, 바이너리 분석, 리버싱 등을 더 공부할 예정입니다.",
+      "url": ""
+    },
+    "pdf": ""
+  },
+  {
+    "slug": "hacking-kospo",
+    "title": "영남권 사이버 공격 방어 대회",
+    "summary": "국가정보원, 부산광역시, 한국남부발전이 함께하는 영남권 사이버 공격 방어대회에 참여",
+    "period": "2025. 10. 25",
+    "category": "학습·스터디",
+    "role": "응시자",
+    "content": "3인 팀 구성으로 다른팀 보다 한 명 적게 진행했고, 웹해킹, 암호학, 인젝션, 개인정보 보호법을 담당했습니다.",
+    "outcomes": "리버싱과 암호학이 연계된 부분이 많아 어려움이 있었습니다.\n\n본선 진출에는 실패했지만, 중고등부에서 중학생 3명에서 진행했다는 점을 봤을 때 좋은 경험이였던거 같습니다.",
+    "sortOrder": 2,
+    "officialLink": {
+      "label": "대회 공식 안내 보기",
+      "url": "https://www.kospo.co.kr/bbs/kospo/95/118394/110488/download.do"
+    },
+    "organizations": {
+      "host": [],
+      "organizer": [],
+      "sponsors": []
+    },
+    "retrospective": {
+      "content": "리버싱과 암호학이 연계된 부분이 많아 어려움이 있었습니다.\n\n본선 진출에는 실패했지만, 중고등부에서 중학생 3명에서 진행했다는 점을 봤을 때 좋은 경험이였던거 같습니다.",
+      "url": ""
+    },
+    "pdf": ""
+  },
+  {
+    "slug": "koi",
+    "title": "정보올림피아드",
+    "summary": "초등, 중등 정보올림피아드 문제를 c++을 통해 해결했습니다.",
+    "period": "2022. 01. 01 - 2025. 12. 31",
+    "category": "학습·스터디",
+    "role": "응시자",
+    "content": "정보올림피아드 문제를 풀어보며 실제 코드를 작성하기 보다는 규칙성 등에 집중하여 문제를 풀이하고 있습니다.",
+    "outcomes": "일반적으로 반복문을 사용해서 풀어야 할 문제들을 수학 공식을 활용하여 문제를 풀이하면서 해결하고 있습니다.",
+    "sortOrder": 3,
+    "officialLink": {
+      "label": "대회 공식 홈페이지",
+      "url": "https://koi.or.kr/"
+    },
+    "organizations": {
+      "host": [],
+      "organizer": [],
+      "sponsors": []
+    },
+    "retrospective": {
+      "content": "일반적으로 반복문을 사용해서 풀어야 할 문제들을 수학 공식을 활용하여 문제를 풀이하면서 해결하고 있습니다.",
+      "url": ""
+    },
+    "pdf": ""
+  },
+  {
+    "slug": "kaist-ipceo",
+    "title": "카이스트 영재기업인교육원 10팀",
+    "summary": "드론 제품 PRD, IA 제작 | 카이스트 영재기업인교육원",
+    "period": "2025. 11. 08 - 2025. 11. 09",
+    "category": "기록·발표",
+    "role": "Product Director",
+    "content": "카이스트 영재기업인 교육원에서 팀 프로젝트를 진행했습니다.\n\n드론을 활용하여 안보적, 경제적 이점을 얻을 수 있는 제품을 기획 하는 주제였고, 이에 맞추어 해양 경계 감지 시스템 드론을 기획했습니다.",
+    "outcomes": "삼진법 반도체, 밀입국이나 안보문제, 드론 경량화 기술에 대해 알게되었습니다.",
+    "sortOrder": 4,
+    "officialLink": {
+      "label": "교육 프로그램 안내",
+      "url": "https://ipceo.kaist.ac.kr/"
+    },
+    "organizations": {
+      "host": [],
+      "organizer": ["KAIST IP영재기업인교육원"],
+      "sponsors": []
+    },
+    "retrospective": {
+      "content": "삼진법 반도체, 밀입국이나 안보문제, 드론 경량화 기술에 대해 알게되었습니다.",
+      "url": ""
+    },
+    "pdf": ""
+  },
+  {
+    "slug": "gcs",
+    "title": "바리스타 자격증",
+    "summary": "바리스타 스킬 (Barista Skills), 브루잉 (Brewing) 자격증 취득",
+    "period": "2026. 06. 01 - 2026. 07. 21",
+    "category": "기타",
+    "role": "응시자",
+    "content": "Global Coffee School 자격증을 취득했습니다.",
+    "outcomes": "각 분야에서 베이직 단계의 자격증을 취득했습니다.",
+    "sortOrder": 5,
+    "officialLink": {
+      "label": "자격·교육기관 안내",
+      "url": "https://www.gcs.global/"
+    },
+    "organizations": {
+      "host": [],
+      "organizer": ["Global Coffee School"],
+      "sponsors": []
+    },
+    "retrospective": {
+      "content": "각 분야에서 베이직 단계의 자격증을 취득했습니다.",
+      "url": ""
+    },
+    "pdf": ""
+  }
+]

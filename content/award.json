@@ -1,0 +1,92 @@
+[
+  {
+    "id": "awards-1",
+    "title": "해킹 메일 아이디어 경진대회 고등부 우수상",
+    "period": "2025. 12. 06",
+    "description": "한국산업단지공단 | 국가정보자원관리원 화재 사고를 이용한 PDF 악성코드 해킹 기법",
+    "sortOrder": 0,
+    "image": "",
+    "content": "",
+    "pdf": "/documents/awards/2025-12-06-hacking-mail-excellence.pdf"
+  },
+  {
+    "id": "awards-2",
+    "title": "정보처리전문가 은상",
+    "period": "2024. 08. 17",
+    "description": "서울특별시 전국 ICT 창의성대회 | 서울컴퓨터교육협의회 | 정보처리기능사 문제 풀이",
+    "sortOrder": 0,
+    "image": "",
+    "content": "",
+    "pdf": "/documents/awards/2024-08-17-ict-information-silver.pdf"
+  },
+  {
+    "id": "awards-6",
+    "title": "정보과학 부문 표창장",
+    "period": "2024. 02. 08",
+    "description": "명장초등학교 | 정보과학 부문 표창장",
+    "sortOrder": 0,
+    "image": "",
+    "content": "",
+    "pdf": "/documents/awards/2024-02-08-school-information-citation.pdf"
+  },
+  {
+    "id": "awards-3",
+    "title": "영재교육원 학업 우수상",
+    "period": "2024. 02. 03",
+    "description": "부산광역시 동래교육지원청 정보영재교육원 | 학업 우수상",
+    "sortOrder": 0,
+    "image": "",
+    "content": "",
+    "pdf": "/documents/awards/2024-02-03-gifted-academic-excellence.pdf"
+  },
+  {
+    "id": "awards-5",
+    "title": "C언어 알고리즘 마스터 장려상",
+    "period": "2023. 08. 12",
+    "description": "서울컴퓨터교육협의회 주최 | C언어 필기 문제 풀이",
+    "sortOrder": 0,
+    "image": "",
+    "content": "",
+    "pdf": "/documents/awards/2023-08-12-c-algorithm-encouragement.pdf"
+  },
+  {
+    "id": "c7731954-2370-4f5a-9064-66707c5c67dd",
+    "title": "정보처리전문가 동상",
+    "period": "2023. 08. 09",
+    "description": "서울특별시 전국 ICT 창의성대회 | 전국컴퓨터교육협의회 | 정보처리기능사 문제풀이",
+    "sortOrder": 0,
+    "image": "",
+    "content": "",
+    "pdf": "/documents/awards/2023-08-09-ict-information-bronze.pdf"
+  },
+  {
+    "id": "awards-4",
+    "title": "교통약자 실내 자율주행 이동카트 최우수상",
+    "period": "2023. 08. 04",
+    "description": "국제청소년로봇연맹 | 교통약자를 위한 실내 이동 자율주행 카트 프로토타입 개발",
+    "sortOrder": 0,
+    "image": "",
+    "content": "",
+    "pdf": "/documents/awards/mobility-cart-excellence.pdf"
+  },
+  {
+    "id": "d74f2ca9-ae63-41ba-8a15-b1277f7b7d13",
+    "title": "교통약자 실내 자율주행 이동카트 대상",
+    "period": "2023. 07. 30",
+    "description": "초등로봇교육연구회 | 교통약자를 위한 실내 이동 자율주행 카트 프로토타입 개발",
+    "sortOrder": 0,
+    "image": "",
+    "content": "",
+    "pdf": "/documents/awards/mobility-cart-grand-prize.pdf"
+  },
+  {
+    "id": "7efdaf88-f4d2-4b48-b6ce-a6f3970eacee",
+    "title": "주니어코딩마스터 장려상",
+    "period": "2022. 08. 24",
+    "description": "서울특별시 전국 ICT 창의성대회 | 서울컴퓨터교육협의회 | 엔트리 부문",
+    "sortOrder": 0,
+    "image": "",
+    "content": "",
+    "pdf": "/documents/awards/2022-08-24-junior-coding-encouragement.pdf"
+  }
+]

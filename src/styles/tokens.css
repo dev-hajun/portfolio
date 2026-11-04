@@ -1,5 +1,8 @@
+/* Shared design values. Keep component layout rules in their own CSS files. */
 :root {
   color-scheme: light;
+
+  /* Colors */
   --color-white: #fff;
   --color-ink: #171717;
   --color-muted: #626262;
@@ -8,26 +11,105 @@
   --color-accent: #2455f5;
   --color-button: #1c1c1c;
   --color-cta: #111;
+  --color-transparent: transparent;
+  --color-header: rgba(255, 255, 255, 0.92);
+  --color-backdrop: rgba(0, 0, 0, 0.65);
+  --color-backdrop-clear: rgba(0, 0, 0, 0);
+  --color-menu-backdrop: rgba(23, 23, 23, 0.12);
+
+  /* Typography: Paperlogy family, weights, sizes, and rhythm */
   --font-body: 'Paperlogy', sans-serif;
   --font-regular: 400;
   --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-black: 900;
+  --font-size-12: 12px;
+  --font-size-14: 14px;
+  --font-size-15: 15px;
+  --font-size-16: 16px;
+  --font-size-17: 17px;
+  --font-size-18: 18px;
+  --font-size-20: 20px;
+  --font-size-21: 21px;
+  --font-size-22: 22px;
+  --font-size-23: 23px;
+  --font-size-24: 24px;
+  --font-size-26: 26px;
+  --font-size-28: 28px;
+  --font-size-30: 30px;
+  --font-size-32: 32px;
+  --font-size-36: 36px;
+  --font-size-38: 38px;
+  --font-size-42: 42px;
+  --font-size-44: 44px;
+  --font-size-52: 52px;
+  --font-size-100: 100px;
+  --font-size-footer-tablet: clamp(48px, 7.03vw, 72px);
+  --line-height-solid: 1;
+  --line-height-tight: 1.25;
+  --line-height-heading: 1.35;
+  --line-height-compact: 1.4;
+  --line-height-snug: 1.45;
+  --line-height-normal: 1.5;
+  --line-height-text: 1.55;
+  --line-height-relaxed: 1.6;
+  --line-height-body: 1.65;
+  --line-height-prose: 1.7;
+  --line-height-button: 24px;
+  --tracking-heading: -0.02em;
+  --tracking-cta: -0.035em;
+  --tracking-prompt: -0.025em;
+  --tracking-footer: -2px;
+  --tracking-footer-mobile: -0.76px;
+
+  /* Spacing scale */
+  --space-4: 4px;
+  --space-6: 6px;
   --space-8: 8px;
+  --space-10: 10px;
   --space-12: 12px;
   --space-16: 16px;
+  --space-20: 20px;
   --space-24: 24px;
+  --space-28: 28px;
+  --space-30: 30px;
   --space-32: 32px;
   --space-40: 40px;
   --space-48: 48px;
   --space-56: 56px;
   --space-64: 64px;
+  --space-72: 72px;
   --space-80: 80px;
   --space-96: 96px;
+
+  /* Layout */
   --content-width: 1120px;
+  --header-height: 72px;
   --page-gutter: 48px;
-  --radius-button: 16px;
+
+  /* Corners, outlines, and elevation */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-circle: 50%;
+  --radius-button: var(--radius-lg);
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 5px;
+  --shadow-toast: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+  /* Existing compact evidence-button proportions */
+  --proof-button-height: 43.47px;
+  --proof-button-padding: 12.42px;
+  --proof-button-font-size: 13.9725px;
+  --proof-button-line-height: 18.63px;
+  --proof-button-radius-scale: 0.77625;
 }
+
+/* CSS variables cannot be used in media-query conditions. */
 @media (max-width: 767px) {
   :root {
+    --header-height: 64px;
     --page-gutter: 24px;
   }
 }

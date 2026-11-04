@@ -1,5 +1,5 @@
 import type {
-  DocumentRecordKind,
+  DetailRecordKind,
   HomeData,
   PageResult,
   PortfolioContent,
@@ -29,8 +29,8 @@ export function createPortfolioData(content: PortfolioContent, pageSize = 6) {
     (a, b) => a.sortOrder - b.sortOrder || a.slug.localeCompare(b.slug),
   );
 
-  function records(kind: RecordKind) {
-    const items = content.records.filter((record) => record.kind === kind);
+  function records<K extends RecordKind>(kind: K) {
+    const items = content[kind].map((record) => ({ ...record, kind }));
     return usesRecordDate(kind)
       ? sortRecordsByDate(items)
       : items.sort((a, b) => a.sortOrder - b.sortOrder || a.id.localeCompare(b.id));
@@ -59,17 +59,18 @@ export function createPortfolioData(content: PortfolioContent, pageSize = 6) {
     };
   }
 
-  const matches = (query: string, title: string, description: string) => {
+  const matches = (query: string, title?: string | null, description?: string | null) => {
     const term = query.toLocaleLowerCase();
     return (
-      title.toLocaleLowerCase().includes(term) || description.toLocaleLowerCase().includes(term)
+      (title ?? '').toLocaleLowerCase().includes(term) ||
+      (description ?? '').toLocaleLowerCase().includes(term)
     );
   };
   const required = <T>(value: T | undefined): T => {
     if (!value) throw new ContentNotFoundError();
     return value;
   };
-  async function read<T>(select: () => T, signal?: AbortSignal): Promise<T> {
+  function read<T>(select: () => T, signal?: AbortSignal): T {
     signal?.throwIfAborted();
     return select();
   }
@@ -86,11 +87,8 @@ export function createPortfolioData(content: PortfolioContent, pageSize = 6) {
         signal,
       ),
     records: (kind: RecordKind, signal?: AbortSignal) => read(() => records(kind), signal),
-    record: (kind: DocumentRecordKind, id: string, signal?: AbortSignal) =>
-      read(
-        () => required(content.records.find((record) => record.kind === kind && record.id === id)),
-        signal,
-      ),
+    record: (kind: DetailRecordKind, id: string, signal?: AbortSignal) =>
+      read(() => ({ ...required(records(kind).find((record) => record.id === id)), kind }), signal),
     projects: (query: string, page: number, signal?: AbortSignal) =>
       read(
         () =>

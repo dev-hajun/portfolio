@@ -1,0 +1,211 @@
+[
+  {
+    "id": "c00f1e6f-4649-4cb0-80e7-002afd9f81d3",
+    "title": "중소벤처기업진흥공단 연수",
+    "period": "2026. 09. 16  -\n2026. 09. 17",
+    "description": "Apple 제조업 R&D 지원센터 | 수료",
+    "sortOrder": 0,
+    "image": "",
+    "content": "애플 제조업 R&D 지원센터에서 12시간 과정을 연수하였습니다.",
+    "organizations": {
+      "host": [],
+      "organizer": ["Apple 제조업 R&D 지원센터"],
+      "sponsors": []
+    },
+    "officialLink": {
+      "label": "교육·프로그램 안내",
+      "url": "https://accelerator.postech.ac.kr/"
+    },
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "pdf": "/documents/education/2026-09-22-kosme-smart-manufacturing.pdf"
+  },
+  {
+    "id": "education-1",
+    "title": "코드잇 스프린트 Full-stack 16기",
+    "period": "2026. 08. 04  -\n2027. 02. 26",
+    "description": "고용노동부 K-디지털 트레이닝 직업훈련 | 이수",
+    "sortOrder": 0,
+    "image": "",
+    "content": "고용노동부가 지원하는 K 디지털 트레이닝 직업훈련을 이수중입니다.",
+    "organizations": {
+      "host": [],
+      "organizer": ["코드잇"],
+      "sponsors": [],
+      "supporters": ["고용노동부 (K-디지털 트레이닝)"]
+    },
+    "officialLink": {
+      "label": "교육 과정 안내",
+      "url": "https://sprint.codeit.kr/"
+    },
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "pdf": "/documents/education/codeit-sprint-full-stack-16-test.pdf"
+  },
+  {
+    "id": "44dbd712-2427-4bf2-a162-7f7ba1916586",
+    "title": "사이버 가디언즈 보안캠프",
+    "period": "2026. 08. 03",
+    "description": "부산권역 | 과학기술정보통신부 | 수료",
+    "sortOrder": 0,
+    "image": "",
+    "content": "과학기술정보통신부가 주최하고 한국정보보호산업협회(KISIA)가 주관하는 청소년 대상 정보보호 교육 프로그램을 수료했습니다.",
+    "organizations": {
+      "host": ["과학기술정보통신부"],
+      "organizer": ["한국정보보호산업협회(KISIA)"],
+      "sponsors": []
+    },
+    "officialLink": {
+      "label": "교육 공고·안내 보기",
+      "url": "https://www.kisia.or.kr/ks/kboard_view.php?PN=56&no=134"
+    },
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "pdf": "/documents/education/2026-08-03-cyber-guardians-completion.pdf"
+  },
+  {
+    "id": "7dd5a87f-8a11-45a8-adf3-f34faf83ee0f",
+    "title": "중학교 졸업학력 검정고시",
+    "period": "2026. 05. 08",
+    "description": "검정고시 | 부산광역시교육청 | 합격",
+    "sortOrder": 0,
+    "image": "",
+    "content": "중학교 졸업학력 검정고시에 합격했습니다. 수학·과학 100점, 6과목 평균 87.33점을 받았습니다.",
+    "organizations": {
+      "host": ["부산광역시교육청"],
+      "organizer": [],
+      "sponsors": []
+    },
+    "officialLink": {
+      "label": "교육청 홈페이지",
+      "url": "https://www.pen.go.kr/"
+    },
+    "retrospective": {
+      "content": "고등학교 진학 목표를 잡고, 관련 학교 성적 산출 방식을 분석해서 수학과 과학 성적만 고입에 반영됨을 확인하였고,\n\n 수학과 과학 성적 100점으로 합격했고, 6과목 평균 87.33점을 받았습니다.",
+      "url": ""
+    },
+    "pdf": ""
+  },
+  {
+    "id": "education-2",
+    "title": "부경대학교 정보보호영재교육원",
+    "period": "2026. 04. 18  -\n2026. 07. 29",
+    "description": "영재교육원 | 부경대학교 | 중퇴",
+    "sortOrder": 0,
+    "image": "",
+    "content": "국립부경대학교 정보보호영재교육원에 재원했으며 중퇴했습니다.",
+    "organizations": {
+      "host": [],
+      "organizer": ["국립부경대학교 정보보호영재교육원"],
+      "sponsors": [],
+      "supporters": ["부산광역시"]
+    },
+    "officialLink": {
+      "label": "교육원 공고·안내 보기",
+      "url": "https://icms.pknu.ac.kr/star"
+    },
+    "retrospective": {
+      "content": "부경대학교 정보보호영재교육원을 중퇴했습니다.\n\n이전 과정인 대구대학교 정보 보호 영재교육원 보다 커리큘럼 구성이 부실해서 코드잇 스프린트에 지원하고 활동하기 위해 중퇴했습니다.",
+      "url": ""
+    },
+    "pdf": ""
+  },
+  {
+    "id": "education-3",
+    "title": "동신중학교 정원 외 학적관리자",
+    "period": "2025. 07. 21",
+    "description": "정원 외 학적관리 | 동신중학교 | 자퇴",
+    "sortOrder": 0,
+    "image": "",
+    "content": "동신중학교에서 정원 외 학적관리 상태로 전환되었습니다.",
+    "organizations": {
+      "host": [],
+      "organizer": ["동신중학교"],
+      "sponsors": []
+    },
+    "officialLink": {
+      "label": "학교 홈페이지",
+      "url": "https://school.busanedu.net/dongshin-m/main.do"
+    },
+    "retrospective": {
+      "content": "고입을 위해서는 중학교에서 성적을 유지하기 보단, 검정고시를 통한 특별전형에 지원하는것이 이점이 커서 상급학교 진학과, 성적 유지 현황을 보고 자퇴를 결정했습니다.",
+      "url": ""
+    },
+    "pdf": ""
+  },
+  {
+    "id": "education-4",
+    "title": "대구대학교 정보보호영재교육원",
+    "period": "2025. 04. 26 -\n2025. 12. 06",
+    "description": "전문과정 | 교육부지정 제3권역 | 수료",
+    "sortOrder": 0,
+    "image": "",
+    "content": "대구대학교 정보보호영재교육원에서 중학교 2학년 때 전문 과정을 이수하고 수료했습니다.",
+    "organizations": {
+      "host": [],
+      "organizer": ["대구대학교 정보보호영재교육원"],
+      "sponsors": []
+    },
+    "officialLink": {
+      "label": "교육원 공고·안내 보기",
+      "url": "https://star.daegu.ac.kr/"
+    },
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "pdf": "/documents/education/2025-12-06-daegu-security-gifted-completion.pdf"
+  },
+  {
+    "id": "education-5",
+    "title": "부산광역시교육청 AI정보영재교육원",
+    "period": "2024. 03. 16  -\n2024. 12. 21",
+    "description": "부산광역시교육청 AI정보영재교육원 | 중퇴",
+    "sortOrder": 0,
+    "image": "",
+    "content": "부산광역시교육청 AI정보영재교육원 중등 1학년 과정에 재원했으며 중퇴했습니다.",
+    "organizations": {
+      "host": ["부산광역시교육청"],
+      "organizer": ["부산광역시교육청 AI정보영재교육원"],
+      "sponsors": []
+    },
+    "officialLink": {
+      "label": "교육원 공고·안내 보기",
+      "url": "https://home.pen.go.kr/talent/main.do"
+    },
+    "retrospective": {
+      "content": "중등 1학년동안 영재교육원을 재원 하면서, 영재교육원 커리큘럼이 부실하다고 판단되었기에 중퇴를 결정했습니다.",
+      "url": ""
+    },
+    "pdf": ""
+  },
+  {
+    "id": "education-6",
+    "title": "동래교육지원청 정보영재교육원",
+    "period": "2022. 03. 16  -\n2023. 12. 06",
+    "description": "영재교육원 | 부산광역시 동래교육지원청 | 수료",
+    "sortOrder": 0,
+    "image": "",
+    "content": "영재교육원 초등 5학년부터 초등 6학년까지 3D 모델링, 하드웨어, 피지컬 컴퓨팅에 대한 교육을 받았습니다.",
+    "organizations": {
+      "host": ["부산광역시교육청"],
+      "organizer": ["동래교육지원청 정보영재교육원"],
+      "sponsors": []
+    },
+    "officialLink": {
+      "label": "교육지원청 홈페이지",
+      "url": "https://home.pen.go.kr/dongnae/main.do"
+    },
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "pdf": ""
+  }
+]

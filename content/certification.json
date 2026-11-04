@@ -1,0 +1,62 @@
+[
+  {
+    "id": "cb4725c6-2d9a-4f3e-a104-7fd55bb25ad0",
+    "title": "AICE Basic (준비중)",
+    "period": "2026. 12. 19",
+    "description": "KT | 응시 준비중",
+    "sortOrder": 0,
+    "image": "",
+    "content": "아직 취득하지 않은 자격증이며, 접수중인 자격증입니다.",
+    "pdf": "/documents/certifications/aice-basic.pdf"
+  },
+  {
+    "id": "69166c34-0017-4303-9a01-b14dc37420c9",
+    "title": "PCCE",
+    "period": "2026. 06. 21",
+    "description": "코딩필수역량인증 | 프로그래머스 | 7년간 유효",
+    "sortOrder": 0,
+    "image": "",
+    "content": "PCCE 응시 후 자격증을 취득했습니다.",
+    "pdf": "/documents/certifications/pcce.pdf"
+  },
+  {
+    "id": "488787ca-5267-4bc0-9722-8d11a7e1b7aa",
+    "title": "ITQ 인터넷 A등급",
+    "period": "2024. 03. 14",
+    "description": "한국생산성본부 | 2029. 03. 14 만료",
+    "sortOrder": 0,
+    "image": "",
+    "content": "ITQ 자격 취득",
+    "pdf": "/documents/certifications/itq-internet.pdf"
+  },
+  {
+    "id": "4c085b13-2c30-43a1-a9ba-79a03d20bd63",
+    "title": "ITQ 아래한글 A등급",
+    "period": "2024. 03. 14",
+    "description": "한국생산성본부 | 2029. 03. 14 만료",
+    "sortOrder": 0,
+    "image": "",
+    "content": "ITQ 자격 취득",
+    "pdf": "/documents/certifications/itq-hangul.pdf"
+  },
+  {
+    "id": "732200e8-a5d7-45f8-bd79-36f8a4ad38e1",
+    "title": "ITQ 한글엑셀 A등급",
+    "period": "2023. 12. 28",
+    "description": "한국생산성본부 | 2028. 12. 28 만료",
+    "sortOrder": 0,
+    "image": "",
+    "content": "ITQ 자격 취득",
+    "pdf": "/documents/certifications/itq-excel.pdf"
+  },
+  {
+    "id": "ad722570-2335-41e7-9aa5-4b66d541ab44",
+    "title": "ITQ 한글파워포인트 A등급",
+    "period": "2023. 02. 02",
+    "description": "한국생산성본부 | 2028. 02. 02 만료",
+    "sortOrder": 0,
+    "image": "",
+    "content": "ITQ 자격 취득",
+    "pdf": "/documents/certifications/itq-powerpoint.pdf"
+  }
+]

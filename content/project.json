@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "con",
+    "title": "CON",
+    "summary": "학생 개발자 프리랜서 구인 플랫폼",
+    "role": "Director · Front-end Developer",
+    "image": "/assets/con.png",
+    "featuredOrder": 1,
+    "period": "2026. 10. 01 -",
+    "stack": ["React"],
+    "description": "학생 개발자와 프로젝트를 연결하는 프리랜서 구인 플랫폼입니다.",
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "officialLink": {
+      "label": "프로젝트 사이트 보기",
+      "url": "https://con.crew-console.com/"
+    },
+    "contributions": [
+      {
+        "title": "React 프런트엔드 개발",
+        "description": "",
+        "items": [
+          {
+            "title": "프런트엔드 웹사이트 개발",
+            "description": "React 기반 Front-end 웹사이트 개발 및 제품, 마케팅, 법률책임자",
+            "link": {
+              "title": "커밋 보기",
+              "url": ""
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cck-ide",
+    "title": "IDE",
+    "summary": "웹 IDE 플랫폼",
+    "role": "Director · Full-stack Developer",
+    "image": "/assets/cck-ide.png",
+    "featuredOrder": 2,
+    "period": "2026. 10. 16 -",
+    "stack": ["Go", "Python", "Next.js"],
+    "description": "브라우저에서 개발하는 웹 IDE 플랫폼입니다.",
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "contributions": [
+      {
+        "title": "웹 IDE 풀스택 개발",
+        "description": "",
+        "items": [
+          {
+            "title": "풀스택 개발 · UI/UX · 보안",
+            "description": "Go, Python, Next.js 기반 Full-stack 웹사이트 개발 및 제품, 법률책임자. UI/UX, 보안, 리소스 최적화를 담당합니다.",
+            "link": {
+              "title": "커밋 보기",
+              "url": ""
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cck-docker",
+    "title": "Docker",
+    "summary": "Docker 컨테이너 관리 대시보드",
+    "role": "Full-stack Developer · UI/UX",
+    "image": "/assets/cck-docker.png",
+    "featuredOrder": 3,
+    "period": "2026. 09. 26 -",
+    "stack": ["Docker"],
+    "description": "crew console official의 서비스를 제어하는 Docker 컨테이너를 관리하는 대시보드입니다.",
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "officialLink": {
+      "label": "프로젝트 사이트 보기",
+      "url": "https://docker.crew-console.com/"
+    },
+    "contributions": [
+      {
+        "title": "컨테이너 관리 대시보드 개발",
+        "description": "",
+        "items": [
+          {
+            "title": "Full-stack 개발 · UI/UX",
+            "description": "Docker 컨테이너 관리 대시보드의 Full-stack 개발 · UI/UX를 담당합니다.\n\n추후 UI는 리펙토링 예정입니다.",
+            "link": {
+              "title": "커밋 보기",
+              "url": ""
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "algorithm",
+    "title": "프로젝트명 미정",
+    "summary": "알고리즘 문제 풀이 플랫폼",
+    "role": "Director · Full-stack Developer",
+    "image": "",
+    "featuredOrder": null,
+    "period": "미정",
+    "stack": ["React", "Go", "Python", "Docker"],
+    "description": "백준을 벤치마킹한 알고리즘 문제 풀이 사이트 입니다.\n\n진행중인 프로젝트 임으로 더욱 상세한 설명은 어렵습니다.",
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "contributions": [
+      {
+        "title": "기여 내용 비공개",
+        "description": "",
+        "items": [
+          {
+            "title": "진행 중인 프로젝트",
+            "description": "진행중인 프로젝트임으로 기여 내용이 제공되지 않습니다.",
+            "link": {
+              "title": "커밋 보기",
+              "url": ""
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cinefund",
+    "title": "CINEFUND",
+    "summary": "모의 영화 펀딩 사이트 React 개발 프로젝트",
+    "role": "기획 및 UI/UX 담당자",
+    "image": "",
+    "featuredOrder": null,
+    "period": "2026. 10. 07 - 2026. 10. 26",
+    "stack": ["React", "Postgresql", "Js"],
+    "description": "코드잇 스프린트 풀스택 과정에서 초급 프로젝트로 '모의 영화 펀딩' 사이트를 만들었습니다.\n\nTMDB를 통해 실제 영화 데이터를 가지고 오고, 캐싱을 통해 내부 DB에서 API 형태로 구현하여 Front-end에 송출되도록 기획하고, PC, 태블릿, 모바일 대응을 지원합니다.",
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "officialLink": {
+      "label": "관련 교육 과정 보기",
+      "url": "https://sprint.codeit.kr/"
+    },
+    "contributions": [
+      {
+        "title": "서비스 기획과 화면 구현",
+        "description": "",
+        "items": [
+          {
+            "title": "UI/UX · DB 설계 · 화면 구현",
+            "description": "UI/UX부분에서 Figma 시안 제작을 담당하고, DB 구조 설계, 유저플로우 개선, 공통 레이아웃 구현 및 영화 비교 페이지를 구현했습니다.",
+            "link": {
+              "title": "커밋 보기",
+              "url": ""
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "valorant",
+    "title": "프로젝트명 미정",
+    "summary": "발로란트 오버레이 플랫폼",
+    "role": "Director · Front-end Developer",
+    "image": "",
+    "featuredOrder": null,
+    "period": "미정",
+    "stack": ["React", "Typescript"],
+    "description": "발로란트 오버레이 플랫폼 및 선수 데이터 분석 서비스입니다.\n\n진행중인 프로젝트 임으로 더욱 상세한 설명은 어렵습니다.",
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "contributions": [
+      {
+        "title": "기여 내용 비공개",
+        "description": "",
+        "items": [
+          {
+            "title": "진행 중인 프로젝트",
+            "description": "진행중인 프로젝트임으로 기여 내용이 제공되지 않습니다.",
+            "link": {
+              "title": "커밋 보기",
+              "url": ""
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

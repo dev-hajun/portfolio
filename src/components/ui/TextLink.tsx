@@ -1,5 +1,8 @@
-import { Link, type LinkProps } from 'react-router-dom';
+import Link from 'next/link';
+import type { ComponentProps } from 'react';
 import { Icon } from './Icon';
+
+type LinkProps = ComponentProps<typeof Link>;
 
 export function TextLink({ children, className = '', ...props }: LinkProps) {
   return (

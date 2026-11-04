@@ -1,0 +1,41 @@
+Technology logos
+
+Original logos downloaded from their official project or brand websites.
+Product names and marks belong to their respective owners.
+
+cpp.png
+Source: https://isocpp.org/assets/images/cpp_logo.png
+
+nodejs.svg
+Source: https://nodejs.org/static/logos/nodejsHex.svg
+
+python.svg
+Source: https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/python-logo-only.svg
+
+go.svg
+Source: https://go.dev/blog/go-brand/Go-Logo/SVG/Go-Logo_Blue.svg
+
+swift.svg
+Source: https://developer.apple.com/swift/downloads/swift-logo.zip
+Archive entry: Swift Logo/Assets/Swift logo/SVG/Swift_logo_color.svg
+
+git.svg
+Source: https://git-scm.com/images/logos/downloads/Git-Icon-1788C.svg
+
+docker.svg
+Source: https://www.docker.com/static/Docker-Logos-1.zip
+Archive entry: docker-logos/SVG/docker-mark-ocean-blue.svg
+
+aws.svg
+Source: https://aws.amazon.com/
+
+google-cloud.ico
+Source: https://www.gstatic.com/cgc/supercloud_favicon.ico
+
+firebase.svg
+Source: https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip
+Archive entry: firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Logomark/SVG/Logomark_Full Color.svg
+
+Git logo: Jason Long, Creative Commons Attribution 3.0 Unported.
+License: https://creativecommons.org/licenses/by/3.0/
+Official Git logo downloads: https://git-scm.com/community/logos

@@ -1,14 +1,17 @@
-import { Link, NavLink } from 'react-router-dom';
+'use client';
+
+import Link from 'next/link';
+import { NavLink } from '../ui/NavLink';
 import { navigation, paths, site } from '../../config/site';
 import { useMobileMenu } from '../../hooks/useMobileMenu';
 import { MenuGlyph } from '../ui/MenuGlyph';
 import { MobileMenu } from './MobileMenu';
+import { BrandName } from '../ui/BrandName';
 
 function Brand() {
   return (
-    <Link className="brand" to={paths.home} aria-label={`${site.brand} 홈페이지`}>
-      {site.brand}
-      <img src="/assets/brand-dot.svg" alt="" />
+    <Link className="brand" href={paths.home} aria-label={`${site.brand} 홈페이지`}>
+      <BrandName />
     </Link>
   );
 }
@@ -21,7 +24,7 @@ export function Header() {
         <Brand />
         <nav className="desktop-nav" aria-label="주 메뉴">
           {navigation.map((item) => (
-            <NavLink to={item.to} key={item.to}>
+            <NavLink href={item.to} key={item.to}>
               {item.label}
             </NavLink>
           ))}

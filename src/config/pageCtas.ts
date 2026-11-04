@@ -12,10 +12,6 @@ const instagram =
   site.footer.socials.find((link) => link.icon === 'instagram')?.href ?? `mailto:${site.email}`;
 
 export const pageCtas = {
-  home: {
-    title: '작은 아이디어를,\n실제 제품으로 만듭니다.',
-    action: { label: '프로젝트 살펴보기', to: paths.projects },
-  },
   about: {
     title: '기획부터 개발까지,\n함께 이야기해 볼까요?',
     action: { label: 'Instagram으로 이야기하기', href: instagram },
@@ -36,10 +32,6 @@ export const pageCtas = {
     title: '배움의 과정들을,\n차곡차곡 기록합니다.',
     action: { label: '다른 교육 기록 보기', to: paths.education },
   },
-  certificationDetail: {
-    title: '배우고 증명한 것들을,\n한곳에 정리합니다.',
-    action: { label: '다른 자격증 보기', to: paths.certifications },
-  },
   awards: {
     title: '도전하며 쌓은 경험을,\n프로젝트에 담았습니다.',
     action: { label: '프로젝트 살펴보기', to: paths.projects },
@@ -56,6 +48,10 @@ export const pageCtas = {
     title: '기록 밖의 이야기도\n함께 나누고 싶습니다.',
     action: { label: 'Instagram으로 이야기하기', href: instagram },
   },
+  extracurricularDetail: {
+    title: '현장에서 쌓은 경험을,\n다음 활동으로 이어갑니다.',
+    action: { label: '다른 대외활동 보기', to: paths.activities },
+  },
   activityDetail: {
     title: '작은 경험들을,\n차곡차곡 기록합니다.',
     action: { label: '다른 활동 보기', to: paths.other },
@@ -67,7 +63,7 @@ export const pageCtas = {
 } satisfies Record<string, PageCtaContent>;
 
 export const pageCtaRoutes: { path: string; key: keyof typeof pageCtas }[] = [
-  { path: paths.home, key: 'home' },
+  { path: paths.home, key: 'about' },
   { path: paths.about, key: 'about' },
   { path: paths.education, key: 'education' },
   { path: `${paths.education}/:id`, key: 'educationDetail' },
@@ -75,8 +71,8 @@ export const pageCtaRoutes: { path: string; key: keyof typeof pageCtas }[] = [
   { path: `${paths.projects}/:slug`, key: 'projectDetail' },
   { path: paths.awards, key: 'awards' },
   { path: paths.certifications, key: 'certifications' },
-  { path: `${paths.certifications}/:id`, key: 'certificationDetail' },
   { path: paths.activities, key: 'activities' },
+  { path: `${paths.activities}/:id`, key: 'extracurricularDetail' },
   { path: paths.other, key: 'other' },
   { path: `${paths.other}/:slug`, key: 'activityDetail' },
 ];

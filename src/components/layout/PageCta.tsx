@@ -1,11 +1,22 @@
-import { matchPath, useLocation } from 'react-router-dom';
+'use client';
+
+import { usePathname } from 'next/navigation';
 import { pageCtaRoutes, pageCtas, type PageCtaContent } from '../../config/pageCtas';
 import { Button } from '../ui/Button';
 import { Icon } from '../ui/Icon';
 
 export function PageCta() {
-  const { pathname } = useLocation();
-  const route = pageCtaRoutes.find((route) => matchPath({ path: route.path, end: true }, pathname));
+  const pathname = usePathname().replace(/\/$/, '') || '/';
+  const route = pageCtaRoutes.find((route) => {
+    const pattern = route.path.split('/');
+    const segments = pathname.split('/');
+    return (
+      pattern.length === segments.length &&
+      pattern.every((part, index) =>
+        part.startsWith(':') ? Boolean(segments[index]) : part === segments[index],
+      )
+    );
+  });
   const cta: PageCtaContent = pageCtas[route?.key ?? 'notFound'];
   const content = (
     <>
@@ -28,7 +39,7 @@ export function PageCta() {
             {content}
           </a>
         ) : (
-          <Button className="page-cta-button" to={cta.action.to}>
+          <Button className="page-cta-button" href={cta.action.to}>
             {content}
           </Button>
         )}

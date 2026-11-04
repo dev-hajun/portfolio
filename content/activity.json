@@ -1,0 +1,67 @@
+[
+  {
+    "id": "activities-3",
+    "title": "2024 창의융합 한마당",
+    "period": "2024. 09. 20 -  2024. 09. 21",
+    "description": "체험형 교육 행사 앙부일구 3D 모델링 제품 출품 | 부산광역시교육청",
+    "sortOrder": 2,
+    "image": "",
+    "content": "체험형 교육 행사에 앙부일구 3D 모델링 제품을 출품했습니다.",
+    "organizations": {
+      "host": ["부산광역시교육청"],
+      "organizer": [],
+      "sponsors": []
+    },
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "officialLink": {
+      "label": "행사 공고·기록 보기",
+      "url": "https://home.pen.go.kr/ncm/na/ntt/selectNttList.do?bbsId=4887&mi=16398"
+    },
+    "pdf": ""
+  },
+  {
+    "id": "activities-4",
+    "title": "K-ICT WEEK in BUSAN 2024",
+    "period": "2024. 09. 10 - 2024. 09. 12",
+    "description": "딥러닝 기반 이미지 센서를 활용한 자동 분리수거 제품 출품 | 부산광역시교육청",
+    "sortOrder": 3,
+    "image": "",
+    "content": "딥러닝 기반 이미지 센서를 활용한 자동 분리수거 제품을 출품했습니다.",
+    "organizations": {
+      "host": ["부산광역시", "과학기술정보통신부", "부산광역시교육청"],
+      "organizer": ["부산정보산업진흥원", "정보통신산업진흥원"],
+      "sponsors": []
+    },
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "officialLink": {
+      "label": "행사 공식 안내 보기",
+      "url": "https://www.busan.go.kr/eng/bsevents/1637651"
+    },
+    "pdf": ""
+  },
+  {
+    "id": "db28c3e5-144c-459a-b2b1-e04a74abdae3",
+    "title": "교통약자 실내 자율주행 이동카트",
+    "period": "2023. 07. 29 - 2023. 07. 30",
+    "description": "초등로봇교육연구회 | 제품 프로토타입 제작",
+    "sortOrder": 4,
+    "image": "",
+    "content": "교통약자를 위한 실내 자율주행 이동카트 프로토타입을 제작했습니다.",
+    "organizations": {
+      "host": [],
+      "organizer": [],
+      "sponsors": []
+    },
+    "retrospective": {
+      "content": "",
+      "url": ""
+    },
+    "pdf": ""
+  }
+]

@@ -53,7 +53,7 @@ export function useScrollReveal(rootRef: RefObject<HTMLElement | null>, pageKey:
     syncMotionPreference();
     collect(root);
 
-    // Lazy routes and API results can add reveal targets after the page mounts.
+    // Filtering and client navigation can add reveal targets after the page mounts.
     const mutations = new MutationObserver((records) => {
       records.forEach((record) => {
         record.removedNodes.forEach((node) => {
@@ -75,15 +75,27 @@ export function useScrollReveal(rootRef: RefObject<HTMLElement | null>, pageKey:
     function revealFocusedContent(event: FocusEvent) {
       if (!(event.target instanceof Element)) return;
       const target = event.target.closest('[data-reveal]');
-      if (target) reveal(target);
+      if (target) {
+        reveal(target);
+        target.classList.remove('reveal-pending');
+      }
+    }
+
+    function finishReveal(event: TransitionEvent) {
+      if (event.propertyName !== 'transform' || !(event.target instanceof Element)) return;
+      if (event.target.matches('[data-reveal].is-visible')) {
+        event.target.classList.remove('reveal-pending');
+      }
     }
 
     root.addEventListener('focusin', revealFocusedContent);
+    root.addEventListener('transitionend', finishReveal);
     motionPreference.addEventListener('change', syncMotionPreference);
     return () => {
       observer?.disconnect();
       mutations.disconnect();
       root.removeEventListener('focusin', revealFocusedContent);
+      root.removeEventListener('transitionend', finishReveal);
       motionPreference.removeEventListener('change', syncMotionPreference);
       targets.forEach((element) => element.classList.remove('reveal-pending', 'is-visible'));
     };

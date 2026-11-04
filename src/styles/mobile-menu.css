@@ -42,11 +42,11 @@
 }
 
 .mobile-menu::backdrop {
-  background: rgba(23, 23, 23, 0.12);
+  background: var(--color-menu-backdrop);
 }
 
 .mobile-menu-inner {
-  padding: 24px var(--page-gutter) 32px;
+  padding: var(--space-24) var(--page-gutter) var(--space-32);
   min-height: 100%;
   display: flex;
   flex-direction: column;
@@ -56,9 +56,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
-  padding-bottom: 24px;
-  margin-bottom: 16px;
+  gap: var(--space-24);
+  padding-bottom: var(--space-24);
+  margin-bottom: var(--space-16);
   border-bottom: 1px solid var(--color-line);
 }
 
@@ -71,11 +71,11 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 16px 0;
-  font-size: 26px;
-  font-weight: 500;
-  line-height: 1.4;
+  gap: var(--space-16);
+  padding: var(--space-16) 0;
+  font-size: var(--font-size-26);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-compact);
   border-bottom: 1px solid var(--color-line);
 }
 
@@ -85,8 +85,8 @@
 
 .mobile-menu-copyright {
   margin-top: auto;
-  padding-top: 40px;
-  font-size: 12px;
+  padding-top: var(--space-40);
+  font-size: var(--font-size-12);
   color: var(--color-muted);
 }
 
@@ -121,9 +121,9 @@
 
 @media (max-width: 767px) {
   .mobile-menu-inner {
-    padding-top: 16px;
+    padding-top: var(--space-16);
   }
   .mobile-menu-top {
-    padding-bottom: 16px;
+    padding-bottom: var(--space-16);
   }
 }

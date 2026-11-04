@@ -1,3 +1,5 @@
+'use client';
+
 import { site, type SocialAction } from '../../config/site';
 import { useClipboard } from '../../hooks/useClipboard';
 import { Icon } from '../ui/Icon';

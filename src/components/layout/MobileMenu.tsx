@@ -1,8 +1,11 @@
-import { NavLink } from 'react-router-dom';
+'use client';
+
+import { NavLink } from '../ui/NavLink';
 import { navigation, site } from '../../config/site';
 import type { useMobileMenu } from '../../hooks/useMobileMenu';
 import { Icon } from '../ui/Icon';
 import { MenuGlyph } from '../ui/MenuGlyph';
+import { BrandName } from '../ui/BrandName';
 
 export function MobileMenu({ menu }: { menu: ReturnType<typeof useMobileMenu> }) {
   return (
@@ -26,8 +29,7 @@ export function MobileMenu({ menu }: { menu: ReturnType<typeof useMobileMenu> })
       <div className="mobile-menu-inner">
         <div className="mobile-menu-top">
           <span className="brand">
-            {site.brand}
-            <img src="/assets/brand-dot.svg" alt="" />
+            <BrandName />
           </span>
           <button
             type="button"
@@ -42,7 +44,7 @@ export function MobileMenu({ menu }: { menu: ReturnType<typeof useMobileMenu> })
         <nav aria-label="모바일 주 메뉴" inert={menu.phase === 'closing'}>
           {navigation.map((item, index) => (
             <NavLink
-              to={item.to}
+              href={item.to}
               key={item.to}
               onClick={menu.close}
               style={{ animationDelay: `${80 + index * 40}ms` }}

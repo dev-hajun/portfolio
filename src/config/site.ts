@@ -1,4 +1,4 @@
-import type { RecordKind, DocumentRecordKind } from '../types/portfolio';
+import type { RecordKind, DetailRecordKind } from '../types/portfolio';
 
 export type SocialAction = { label: string; icon: string } & (
   { href: string; copyText?: never } | { copyText: string; href?: never }
@@ -18,11 +18,10 @@ export const paths = {
 export const projectPath = (slug: string) => `${paths.projects}/${encodeURIComponent(slug)}`;
 
 export const activityPath = (slug: string) => `${paths.other}/${encodeURIComponent(slug)}`;
-export const recordPath = (kind: DocumentRecordKind, id: string) =>
+export const recordPath = (kind: DetailRecordKind, id: string) =>
   `${paths[kind]}/${encodeURIComponent(id)}`;
 
 const menu = {
-  about: { label: '소개', to: paths.about },
   education: { label: '교육현황', to: paths.education },
   projects: { label: '프로젝트', to: paths.projects },
   awards: { label: '수상이력', to: paths.awards },
@@ -34,13 +33,16 @@ const menu = {
 export const navigation = Object.values(menu);
 
 export const site = {
-  brand: 'HAJUN',
+  brand: 'dev.hajun',
   name: '정하준',
   englishName: 'Hajun Jeong',
+  birthYear: '2011년',
+  previousName: '정서준',
   title: '하준의 포트폴리오',
   email: 'contact@hajun.dev',
   copyright: '© 2026 Hajun Jeong. All rights reserved.',
-  profileImage: '/assets/profile.jpg' as string | null,
+  profileImage: '/assets/profile.jpg',
+  resumeUrl: null as string | null,
   hero: {
     eyebrow: 'Portfolio',
     greeting: '안녕하세요! 저는',
@@ -48,10 +50,10 @@ export const site = {
     suffix: '하준입니다.',
   },
   about: {
-    eyebrow: 'ABOUT · 정하준',
+    eyebrow: 'ABOUT ME',
     title: '작은 제품이 세상을 바꾼다는\n믿음으로 개발합니다.',
     description:
-      '풀스택 개발 경험과 팀 프로젝트, 제품 출품 및 대외활동을 통해\n어떠한 제품과 서비스를 만들지 고민하고 작은 영향력을 발휘합니다.',
+      '풀스택 개발 경험과 팀 프로젝트, 제품 출품 및 대외활동을 통해 어떤 제품과 서비스를 만들지 고민하며 작은 변화를 만들어갑니다.',
     training: '코드잇 스프린트 Full-stack 16기',
     trainingDescription: '스프린터 · 고용노동부 K-디지털 트레이닝 훈련',
     trainingPeriod: '2026. 08. 04 - 2027. 02. 26',
@@ -70,6 +72,7 @@ export const site = {
       },
     ],
     socials: [
+      { label: 'GitHub · hajwin110118', icon: 'github', href: 'https://github.com/hajwin110118' },
       {
         label: 'Instagram',
         icon: 'instagram',
@@ -123,17 +126,39 @@ export const recordLinks = [
   { ...menu.other, description: '학습·스터디·발표 등의 경험' },
 ];
 
-export const skills = [
-  { title: 'Development', icon: 'code', lines: ['Node.js · Python · C++', 'Flutter · Swift'] },
+interface SkillGroup {
+  title: string;
+  icon: string;
+  items: { name: string; image?: string }[];
+}
+
+export const skills: SkillGroup[] = [
+  {
+    title: 'Development',
+    icon: 'code',
+    items: [
+      { name: 'C++', image: '/assets/technologies/cpp.png' },
+      { name: 'Node.js', image: '/assets/technologies/nodejs.svg' },
+      { name: 'Python', image: '/assets/technologies/python.svg' },
+      { name: 'Go', image: '/assets/technologies/go.svg' },
+      { name: 'Swift', image: '/assets/technologies/swift.svg' },
+    ],
+  },
   {
     title: 'Infrastructure',
     icon: 'work-outline',
-    lines: ['AWS · GCP · Docker', 'Firebase · Git'],
+    items: [
+      { name: 'AWS', image: '/assets/technologies/aws.svg' },
+      { name: 'Google Cloud', image: '/assets/technologies/google-cloud.ico' },
+      { name: 'Docker', image: '/assets/technologies/docker.svg' },
+      { name: 'Firebase', image: '/assets/technologies/firebase.svg' },
+      { name: 'Git', image: '/assets/technologies/git.svg' },
+    ],
   },
   {
     title: 'Security',
     icon: 'lock',
-    lines: ['Cryptography · Reversing', 'Binary analysis · Write-up'],
+    items: [{ name: 'Cryptography · Reversing' }, { name: 'Binary analysis · Write-up' }],
   },
 ];
 

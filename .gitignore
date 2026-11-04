@@ -1,6 +1,11 @@
 # Dependencies and generated builds
 node_modules/
 dist/
+.next/
+out/
+next-env.d.ts
+/src/data/document-files.json
+/public/pdfjs/
 coverage/
 .vite/
 .cache/

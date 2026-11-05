@@ -11,8 +11,8 @@
     "build": "node scripts/prepare-static-assets.mjs && next build",
     "preview": "serve dist --listen tcp://127.0.0.1:4173",
     "typecheck": "tsc --noEmit",
-    "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format": "prettier --write src content scripts README.md package.json next.config.ts tsconfig.json --ignore-path .gitignore",
+    "format:check": "prettier --check src content scripts README.md package.json next.config.ts tsconfig.json --ignore-path .gitignore"
   },
   "dependencies": {
     "next": "^16.4.5",
@@ -27,5 +27,11 @@
     "prettier": "^3.9.10",
     "serve": "^14.2.4",
     "typescript": "~5.9.3"
+  },
+  "prettier": {
+    "singleQuote": true,
+    "trailingComma": "all",
+    "printWidth": 100,
+    "tabWidth": 2
   }
 }
